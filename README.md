@@ -1,2 +1,2 @@
-# vercel--implementing
+# simple-cicd-demo
 Learning with GitHub
